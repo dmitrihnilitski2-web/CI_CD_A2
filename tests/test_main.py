@@ -1,4 +1,3 @@
-import pytest
 from main import generate_data, clean_and_optimize
 
 
